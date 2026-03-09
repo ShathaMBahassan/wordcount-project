@@ -1,0 +1,15 @@
+
+
+<h1>There are {{count_word}} words in your text</h1>
+
+<a href="{% url 'home' %}"> Start again </a>
+<h1>Your Text: </h1>
+<br \>
+{{text}}
+
+<h1>Count Word</h1>
+{% for word , total in count_dictionary%}
+{{word}} - {{total}}
+<br \>
+{% endfor %}
+
